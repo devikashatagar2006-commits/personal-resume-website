@@ -8,12 +8,12 @@
 
     <title>About Me | Devika Shatagar</title>
 
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./style.css">
 </head>
 
 <body class="inner-page">
 
-    <!-- Header -->
+    <!-- HEADER -->
     <header class="header">
         <nav class="navbar">
 
@@ -21,7 +21,10 @@
                 <div class="logo">DS</div>
             </div>
 
-            <button class="menu-btn" id="menuBtn">☰</button>
+            <button class="menu-btn" id="menuBtn" type="button"
+                aria-label="Toggle navigation">
+                ☰
+            </button>
 
             <ul class="nav-links" id="navMenu">
                 <li><a href="index.html">Home</a></li>
@@ -34,32 +37,38 @@
         </nav>
     </header>
 
-    <!-- Page Banner -->
+    <!-- PAGE BANNER -->
     <section class="page-banner">
         <p>GET TO KNOW ME</p>
         <h1>About Me</h1>
         <p>A little introduction about myself, my interests and my goals.</p>
     </section>
 
-    <!-- About Content -->
+    <!-- ABOUT CONTENT -->
     <main class="page-container">
 
         <section class="content-card about-page">
 
+            <!-- PROFILE -->
             <div class="about-profile">
-              <img src="./assets/Devika Shatagar.jpg" alt="Devika Shatagar">
+
+                <img src="./Devika Shatagar.jpg" alt="Devika Shatagar">
+
                 <div>
                     <h2>Devika Shatagar</h2>
+
                     <p class="about-role">
                         Computer Science and Engineering Student
                     </p>
-                    <p>
-                        AGMR CET, Varur, Hubli
-                    </p>
+
+                    <p>AGMR CET, Varur, Hubli</p>
                 </div>
+
             </div>
 
+            <!-- INTRODUCTION -->
             <div class="about-text">
+
                 <h2>Who Am I?</h2>
 
                 <p>
@@ -82,8 +91,10 @@
                     developer and build useful digital solutions
                     that can make people's work easier.
                 </p>
+
             </div>
 
+            <!-- INFORMATION CARDS -->
             <div class="about-info-grid">
 
                 <div class="about-info-item">
@@ -124,13 +135,16 @@
 
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer class="footer">
         <p>© 2026 Devika Shatagar | Personal Portfolio</p>
     </footer>
 
+    <!-- JQUERY -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="./js/script.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="./script.js"></script>
 
 </body>
 </html>
